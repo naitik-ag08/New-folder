@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Naitik Agarwal">
+    <meta name="description" content="This page contains all the things I am learning how to create as I learn HTML.">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+    <header class="header">
+        <nav class="header_nav">
+            <h1 class="header_h1">Little Taco Shop</h1>
+            <ul class="header_ul">
+                <li>
+                    <a href="index.html"> Home</a>
+                </li>
+                
+                <li>
+                    <a href="index.html#ourMenu">Our Menu</a>
+                </li>
+                <li>
+                    <a href="hours.html">Store Hours</a>
+                </li>
+                <li>
+                    <a href="about.html">About LTS</a>
+                </li>
+                
+            </ul>
+        </nav>
+    </header>
+    <section class="hero"> 
+        <figure>
+            <img src="images/tacos_close_up_400x260.png" alt="Tocos Closeup" width="400" height="260">
+            <figcaption class="offscreen">Little Taco shop Tacos</figcaption>
+        </figure></section>
+    <main class="main" >
+        <article class="main_article">
+            <h2>Our Location</h2>
+            <address>
+                555 Taco Temtation Lane, Suite T<br>
+                Kansas City, MO 55555-55555
+                <br><br>
+                Phone: <a href="tel:+5555555555">555-555-5555</a>
+            </address>
+        </article>
+        <article id="main_article contact">
+            <h2>Contact Form</h2>
+            <form action="samridhi" method="post" enctype="text/plain" class="contact__form">
+            <fieldset class="contact__fieldset">
+                <legend class="offscreen">Send Us A Message</legend>
+                <p class="contact__p">
+                    <label class="contact__label"for="name" >Name:</label>
+                <input class="contact__input" type="text" name="name" id="name" placeholder="Naitil Agarwal" autocomplete="on" required autofocus>
+                </p>
+                <p class="contact__p">
+                <label class="contact__label" for="email">Email:</label>
+                <input class="contact__input" type="email" name="email" id="email" placeholder="naitil@example.com" autocomplete="email" required>
+                </p>
+                <p class="contact__p">
+                <label class="contact__label" for="message">Your Message:</label>
+                <br>
+                <textarea  class="contact__textarea" name="message" id ="message" cols="30" rows="10" placeholder="Type your message here"></textarea>
+                </p>
+            </fieldset>
+            <button class="contact__button" type="submit">Submit</button>
+            <button class="contact__button" type="reset">Reset</button>
+            </form>
+        </article>
+            <article>
+            <br>
+             <p>
+            <a href="#">Back to Top</a>
+            </p>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <p> 
+            <span class="nowrap">Copyright &copy </span>
+            <span class="nowrap">The Little Tacos Shop</span>
+        </p>
+    </footer>
+</body>
+</html>

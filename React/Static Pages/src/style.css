@@ -1,0 +1,59 @@
+* {
+    padding: 0;
+    margin: 0;
+
+}
+
+body {
+    background-color: #282D35;
+    color: white;
+    
+    font-family: Inter ,sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+.header {
+
+    height: 90px;
+    background-color: #21222a;
+    padding: 30px 25px;
+}
+.nav {
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+.nav-logo{
+    margin-right: 15px;
+}
+
+.nav-h1 {
+    color: #61DAFB;
+    font-size: 1.3rem;
+}
+
+.main {
+    padding: 60px;
+    background-image: url(react-logo-half.png);
+    background-repeat: no-repeat;
+    background-position:right 70%;
+    
+}
+.main>h1 {
+    margin: 0;
+    font-size: 2.4rem;
+}
+.main>ul {
+    margin-top: 46px;
+    max-width: 400px;
+}
+.main>ul>li {
+    padding-block: 20px;
+    line-height: 19px;
+}
+.main>ul>li::marker{
+    color:#61DAFB;
+    font-size: 1.5rem;
+}
+
+

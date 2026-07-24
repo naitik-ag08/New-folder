@@ -1,0 +1,22 @@
+* { /* here (*)  used to make change on whole file*/
+    /* font-family:'Courier New', Courier, monospace ;
+} */
+body{
+    font-size: 22px;
+}
+h1, h2 {
+    color: blue;
+}
+p {
+    color: purple;
+}
+.highlight {
+    text-transform: uppercase;
+    background-color: gold;
+}
+.gray {
+    color: gray;
+}
+#second{
+    font-style: italic;
+}

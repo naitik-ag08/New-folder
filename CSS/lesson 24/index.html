@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Naitik Agarwal">
+    <meta name="description" content="This page contains all the things I am learning how to create as I learn HTML.">
+    <title>Home page</title>
+    <link rel="icon" href="html15.png" type="image/pexels-realtoughcandy-11035371">
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+    <header class="header">
+            <h1 class="header_h1"> Little taco shop</h1>
+
+        <nav class="header_nav">
+            <ul class="header_ul">
+
+                <li class="nowrap">
+                    <a href="#ourMenu">Our Menu</a>
+                </li>
+                <li class="nowrap">
+                    <a href="hours.html">Store Hours</a>
+                </li>
+                <li class="nowrap">
+                    <a href="contact.html">Contact Us</a>
+                </li>
+                <li class="nowrap">
+                    <a href="about.html">About </a>
+                </li>
+                
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <h2 class="hero_h2">Bienvenidos</h2>
+            <figure>
+            <img src="images/tacos_and_drink_1000x667.png" alt="Tacos and drink image" width="1000" height="667">
+            <figcaption class="offscreen">Tacos and a Drink</figcaption>
+            </figure>
+    </section>
+    <main class="main">
+        <article id="menu" class="main_article menu">
+            <h2 class="menu_h2">Our Menu</h2>
+            <table class="menu__container">
+                <caption class="offscreen">Our Tacos</caption>
+                <thead>
+                    <tr>
+                        <th class="menu__header" scope="col">Tacos</th>
+                        <th class="menu__header" scope="col">Qty</th>
+                        <th class="menu__header" scope="col">Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th class="menu__item menu__cr" scope="row" rowspan="3">Crunchy</th>
+                        <td class="menu__item" >1</td>
+                        <td class="menu__item" >$1.50</td>
+                    </tr>
+                    <tr>
+                        <td class="menu__item" >2</td>
+                        <td class="menu__item" >$2.50</td>
+                    </tr>
+                    <tr>
+                        <td class="menu__item" >3</td>
+                        <td class="menu__item" >$3.25</td>
+                    </tr>
+                    <tr>
+                        <th class="menu__item menu__sf" scope="row" rowspan="3">Soft</th>
+                        <td class="menu__item" >1</td>
+                        <td class="menu__item" >$2.00</td>
+                    </tr>
+                    <tr>
+                        <td class="menu__item">2</td>
+                        <td class="menu__item">$3.50</td>
+                    </tr>
+                    <tr>
+                        <td class="menu__item" >3</td>
+                        <td class="menu__item" >$4.50</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td class="menu__item menu__cs" colspan="3">Chips & Salsa $2</td>
+                    </tr>
+                </tfoot>
+            </table>
+            
+            <p class="center" >
+            <a href="#">Back to Top</a>
+            </p>
+        </article>
+    </main>
+    <hr>
+    <footer class="foooter">
+        <p> 
+            <span class="nowrap">Copyright &copy; <time id="year"></time></span>
+            <span class="nowrap">The Little Tacos Shop</span>
+        </p>
+    </footer>
+</body>
+</html>

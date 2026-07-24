@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Naitik Agarwal">
+    <meta name="description" content="This page contains all the things I am learning how to create as I learn HTML.">
+    <title>Home page</title>
+    <link rel="icon" href="html15.png" type="image/pexels-realtoughcandy-11035371">
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Welcome to little taco shop</h1>
+            <ul>
+                <li>
+                    <a href="#aboutLTS">About LTS</a>
+                </li>
+                <li>
+                    <a href="#ourMenu">Our Menu</a>
+                </li>
+                <li>
+                    <a href="hours.html">Store Hours</a>
+                </li>
+                <li>
+                    <a href="contact.html">Contact Us</a>
+                </li>
+                
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article id="start">
+            <figure>
+            <img src="images/tacos_and_drink_400x267.png" alt="Tacos and drink image" width="400" height="267" option loading="lazy">
+            <figcaption>Tacos and a Drink</figcaption>
+            </figure>
+        </article>
+        <hr>
+        <article id="aboutLTS">
+            <h2>About <abbr title="Little Tacos Shop">LTS</abbr></h2>
+            <p>
+                <abbr title="Little Tacos Shop">LTS</abbr> was founded in 2026. Our shop was built from a <strong>love of tacos</strong> 🌮🌮🌮. We hope our shop adds a unique and interesting place to our little town.
+            </p>
+            <aside>
+                <h2>Taco Trivia</h2>
+                <details>
+                    <summary>When did taco first appear in the India?</summary>
+                    <p>March 2010</p>
+                </details>
+            </aside>
+        </article>
+        <hr>
+        <article id="ourMenu">
+            <h2>Our Menu</h2>
+            <table>
+                <caption>Our Tacos</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Tacos</th>
+                    <th scope="col">Qty</th>
+                        <th scope="col">Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row" rowspan="3">Crunchy</th>
+                        <td>1</td>
+                        <td>$1.50</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>$2.50</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>$3.25</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" rowspan="3">Soft</th>
+                        <td>1</td>
+                        <td>$2.00</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>$3.50</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>$4.50</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Chips & Salsa $2</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </article>
+    </main>
+    <footer>
+        <p>
+        <a href="#">Back to Top</a>
+        </p>
+        <hr>
+        <p>Copyright &copy The Little Tacos Shop</p>
+    </footer>
+</body>
+</html>
